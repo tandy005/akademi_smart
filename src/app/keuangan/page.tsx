@@ -65,8 +65,9 @@ export default function KeuanganPage() {
       let url = '/api/finance?';
       if (selectedMonth) url += `month=${selectedMonth}&`;
       if (selectedType !== 'ALL') url += `type=${selectedType}&`;
+      url += `_t=${Date.now()}`;
 
-      const res = await fetch(url);
+      const res = await fetch(url, { cache: 'no-store' });
       if (res.ok) {
         const data = await res.json();
         setTransactions(data.transactions || []);
@@ -102,12 +103,32 @@ export default function KeuanganPage() {
     try {
       const res = await fetch('/api/finance', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-client-role': role,
+        },
         body: JSON.stringify(formData),
       });
 
       if (res.ok) {
+        const newTx: CashTransaction = await res.json();
         setIsModalOpen(false);
+
+        // Optimistically update list & totals immediately
+        setTransactions((prev) => [newTx, ...prev]);
+        setBalanceData((prev) => ({
+          currentBalance:
+            prev.currentBalance + (newTx.type === 'INCOME' ? newTx.amount : -newTx.amount),
+          totalIncomeAll:
+            prev.totalIncomeAll + (newTx.type === 'INCOME' ? newTx.amount : 0),
+          totalExpenseAll:
+            prev.totalExpenseAll + (newTx.type === 'EXPENSE' ? newTx.amount : 0),
+          filteredIncome:
+            prev.filteredIncome + (newTx.type === 'INCOME' ? newTx.amount : 0),
+          filteredExpense:
+            prev.filteredExpense + (newTx.type === 'EXPENSE' ? newTx.amount : 0),
+        }));
+
         setFormData({
           type: 'EXPENSE',
           category: 'Sewa Lapangan',
@@ -118,11 +139,11 @@ export default function KeuanganPage() {
         });
         fetchData();
       } else {
-        const d = await res.json();
-        setErrorMsg(d.error || 'Gagal menyimpan transaksi');
+        const d = await res.json().catch(() => null);
+        setErrorMsg(d?.error || 'Gagal menyimpan transaksi. Pastikan Anda memiliki hak akses Pengurus.');
       }
     } catch {
-      setErrorMsg('Terjadi kesalahan jaringan');
+      setErrorMsg('Terjadi kesalahan jaringan saat menyimpan transaksi.');
     } finally {
       setSubmitting(false);
     }
@@ -131,11 +152,18 @@ export default function KeuanganPage() {
   const handleDelete = async (id: string, desc: string) => {
     if (!confirm(`Hapus transaksi "${desc}"?`)) return;
     try {
-      const res = await fetch(`/api/finance?id=${id}`, { method: 'DELETE' });
+      const res = await fetch(`/api/finance?id=${id}`, {
+        method: 'DELETE',
+        headers: {
+          'x-client-role': role,
+        },
+      });
       if (res.ok) {
+        setTransactions((prev) => prev.filter((t) => t.id !== id));
         fetchData();
       } else {
-        alert('Gagal menghapus transaksi');
+        const errJson = await res.json().catch(() => null);
+        alert(errJson?.error || 'Gagal menghapus transaksi. Pastikan Anda memiliki hak akses Pengurus.');
       }
     } catch {
       alert('Terjadi kesalahan jaringan');

@@ -60,8 +60,8 @@ export default function KasPage() {
     setLoading(true);
     try {
       const [memRes, duesRes] = await Promise.all([
-        fetch('/api/members'),
-        fetch(`/api/dues?year=${year}`),
+        fetch('/api/members', { cache: 'no-store' }),
+        fetch(`/api/dues?year=${year}&_t=${Date.now()}`, { cache: 'no-store' }),
       ]);
 
       if (memRes.ok) setMembers(await memRes.json());
@@ -113,7 +113,10 @@ export default function KasPage() {
     try {
       const res = await fetch('/api/dues', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-client-role': role,
+        },
         body: JSON.stringify({
           dueId: payModalDue.id,
           isPaid: true,
@@ -126,18 +129,27 @@ export default function KasPage() {
       if (res.ok) {
         const result = await res.json();
         const updatedDue = result.due;
+
+        // 1. Instantly update state in React so the green checkmark (CheckCircle2) appears immediately
+        setDues((prev) =>
+          prev.map((d) => (d.id === updatedDue.id ? { ...d, ...updatedDue } : d))
+        );
+
         setPayModalDue(null);
-        await fetchData();
+
+        // 2. Refresh from server in background
+        fetchData();
 
         if (payModalMember) {
           setReceiptDue(updatedDue);
           setReceiptMember(payModalMember);
         }
       } else {
-        alert('Gagal mencatat pembayaran');
+        const errData = await res.json().catch(() => null);
+        alert(errData?.error || 'Gagal mencatat pembayaran. Pastikan Anda memiliki akses Pengurus.');
       }
     } catch {
-      alert('Terjadi kesalahan jaringan');
+      alert('Terjadi kesalahan jaringan saat mencatat pembayaran.');
     } finally {
       setSubmitting(false);
     }

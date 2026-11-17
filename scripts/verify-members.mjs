@@ -28,40 +28,79 @@ async function verify() {
   const jsonPath = path.join(rootDir, 'data', 'volleyball_db.json');
   const localDb = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   console.log(`JSON Members Count: ${localDb.members.length}`);
-  console.table(localDb.members.map(m => ({
-    No: m.id,
-    Reg: m.registrationNumber,
-    Nama: m.name,
-    JK: m.gender,
-    Umur: m.age,
-    Kategori: m.category,
-    NoWA: m.phone
-  })));
+
+  const localSummary = localDb.members.map((m) => {
+    const oktDue = localDb.dues.find((d) => d.memberId === m.id && d.year === 2026 && d.month === 10);
+    const novDue = localDb.dues.find((d) => d.memberId === m.id && d.year === 2026 && d.month === 11);
+    const desDue = localDb.dues.find((d) => d.memberId === m.id && d.year === 2026 && d.month === 12);
+    const oktPaid = oktDue ? oktDue.isPaid : false;
+    const novPaid = novDue ? novDue.isPaid : false;
+    const desPaid = desDue ? desDue.isPaid : false;
+
+    let badge = '';
+    if (oktPaid && novPaid) {
+      badge = '✅ Lunas Okt-Nov' + (desPaid ? ' & Des' : '');
+    } else if (oktPaid && !novPaid) {
+      badge = '☑️ Blm bayar Nov';
+    } else {
+      badge = '☑️☑️ Blm bayar Okt & Nov';
+    }
+
+    return {
+      No: m.id,
+      Reg: m.registrationNumber,
+      Nama: m.name,
+      Okt26: oktPaid ? 'Lunas' : 'Belum',
+      Nov26: novPaid ? 'Lunas' : 'Belum',
+      Des26: desPaid ? 'Lunas' : 'Belum',
+      Status: badge,
+    };
+  });
+  console.table(localSummary);
 
   if (databaseUrl) {
     console.log('\n--- 2. Checking Neon Database ---');
     const sql = neon(databaseUrl);
     const dbMembers = await sql`
-      SELECT id, registration_number, name, gender, birth_date, phone, category, status
+      SELECT id, registration_number, name
       FROM members
       ORDER BY id ASC;
     `;
+    const dues = await sql`SELECT member_id, month, year, is_paid FROM monthly_dues WHERE year = 2026;`;
+
     console.log(`Neon Members Count: ${dbMembers.length}`);
-    console.table(dbMembers.map(m => ({
-      ID: m.id,
-      Reg: m.registration_number,
-      Nama: m.name,
-      JK: m.gender,
-      Kategori: m.category,
-      NoWA: m.phone,
-      Status: m.status
-    })));
+
+    const neonSummary = dbMembers.map((m) => {
+      const oktDue = dues.find((d) => d.member_id === m.id && d.month === 10);
+      const novDue = dues.find((d) => d.member_id === m.id && d.month === 11);
+      const desDue = dues.find((d) => d.member_id === m.id && d.month === 12);
+      const oktPaid = oktDue ? oktDue.is_paid : false;
+      const novPaid = novDue ? novDue.is_paid : false;
+      const desPaid = desDue ? desDue.is_paid : false;
+
+      let badge = '';
+      if (oktPaid && novPaid) {
+        badge = '✅ Lunas Okt-Nov' + (desPaid ? ' & Des' : '');
+      } else if (oktPaid && !novPaid) {
+        badge = '☑️ Blm bayar Nov';
+      } else {
+        badge = '☑️☑️ Blm bayar Okt & Nov';
+      }
+
+      return {
+        ID: m.id,
+        Reg: m.registration_number,
+        Nama: m.name,
+        Okt26: oktPaid ? 'Lunas' : 'Belum',
+        Nov26: novPaid ? 'Lunas' : 'Belum',
+        Des26: desPaid ? 'Lunas' : 'Belum',
+        Status: badge,
+      };
+    });
+    console.table(neonSummary);
 
     const users = await sql`SELECT id, username, name, role FROM users ORDER BY role ASC, id ASC;`;
     console.log(`Neon Users Count: ${users.length}`);
-
-    const dues = await sql`SELECT COUNT(*) as count FROM monthly_dues;`;
-    console.log(`Neon Monthly Dues Count: ${dues[0].count}`);
   }
 }
 
