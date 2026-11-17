@@ -542,6 +542,10 @@ function seedDynamicDates(data: AppData) {
 let memoryCache: AppData | null = null;
 
 function getDatabaseLocal(): AppData {
+  if (memoryCache) {
+    return memoryCache;
+  }
+
   try {
     if (!fs.existsSync(DATA_DIR)) {
       try {
@@ -605,7 +609,7 @@ export async function getDatabaseAsync(): Promise<AppData> {
   try {
     const neonPromise = getNeonDatabase();
     const timeoutPromise = new Promise<null>((_, reject) =>
-      setTimeout(() => reject(new Error('Neon query timeout')), 2000)
+      setTimeout(() => reject(new Error('Neon query timeout')), 8000)
     );
     const neonData = await Promise.race([neonPromise, timeoutPromise]);
     if (neonData && neonData.members && neonData.members.length > 0) {

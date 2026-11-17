@@ -140,10 +140,14 @@ export default function KeuanganPage() {
         fetchData();
       } else {
         const d = await res.json().catch(() => null);
-        setErrorMsg(d?.error || 'Gagal menyimpan transaksi. Pastikan Anda memiliki hak akses Pengurus.');
+        const errMsg = d?.error || 'Gagal menyimpan transaksi. Pastikan Anda memiliki hak akses Pengurus.';
+        setErrorMsg(errMsg);
+        alert(errMsg);
       }
     } catch {
-      setErrorMsg('Terjadi kesalahan jaringan saat menyimpan transaksi.');
+      const netErr = 'Terjadi kesalahan jaringan saat menyimpan transaksi.';
+      setErrorMsg(netErr);
+      alert(netErr);
     } finally {
       setSubmitting(false);
     }

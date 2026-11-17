@@ -134,7 +134,9 @@ export async function POST(req: Request) {
             recorded_by = EXCLUDED.recorded_by;
         `;
       } catch (neonErr) {
-        console.warn('Direct Neon transaction sync warning:', neonErr);
+        console.error('Direct Neon transaction sync error:', neonErr);
+        const errMsg = neonErr instanceof Error ? neonErr.message : String(neonErr);
+        return NextResponse.json({ error: `Gagal menyimpan ke Neon PostgreSQL: ${errMsg}` }, { status: 500 });
       }
     }
 
