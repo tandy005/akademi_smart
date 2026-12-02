@@ -306,7 +306,8 @@ async function main() {
     INSERT INTO users (id, username, password_hash, name, role, member_id)
     VALUES ('u-admin', 'admin', ${adminPassHash}, 'Administrator Garuda Muda', 'ADMIN', NULL)
     ON CONFLICT (username) DO UPDATE SET
-      password_hash = EXCLUDED.password_hash,
+      password_hash = 
+      .password_hash,
       name = EXCLUDED.name,
       role = EXCLUDED.role;
   `;

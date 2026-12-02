@@ -19,7 +19,7 @@ export default function PageHeader({
   actions,
 }: PageHeaderProps) {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <div className="flex flex-col gap-4 border-b border-slate-200 pb-5 xl:flex-row xl:items-end xl:justify-between">
       <div>
         {badgeText && (
           <div className="mb-1.5 inline-flex items-center gap-1.5">
@@ -31,13 +31,13 @@ export default function PageHeader({
             </Badge>
           </div>
         )}
-        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">{title}</h1>
-        <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl leading-relaxed">
+        <h1 className="text-2xl sm:text-4xl font-bold text-slate-900 tracking-tight">{title}</h1>
+        <p className="text-sm text-slate-500 mt-2 max-w-2xl leading-relaxed">
           {subtitle}
         </p>
       </div>
 
-      {actions && <div className="flex items-center gap-2 self-start sm:self-auto">{actions}</div>}
+      {actions && <div className="flex max-w-full flex-wrap items-center gap-2">{actions}</div>}
     </div>
   );
 }

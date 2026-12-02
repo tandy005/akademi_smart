@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRole } from '@/context/RoleContext';
 import {
@@ -39,6 +39,25 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }: NavbarProps) 
   const [isAlertDismissed, setIsAlertDismissed] = useState(false);
   const [hoursLeft, setHoursLeft] = useState<number | null>(null);
 
+  const headerRef = useRef<HTMLElement>(null);
+
+  useLayoutEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const root = document.documentElement;
+    const updateHeight = () => {
+      root.style.setProperty('--app-header-height', `${header.offsetHeight}px`);
+    };
+
+    updateHeight();
+    const observer = new ResizeObserver(updateHeight);
+    observer.observe(header);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty('--app-header-height');
+    };
+  }, []);
   useEffect(() => {
     const checkUpcoming = async () => {
       try {
@@ -71,7 +90,7 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }: NavbarProps) 
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 bg-white border-b border-slate-200 text-slate-800 shadow-xs print:hidden">
+    <header ref={headerRef} className="fixed inset-x-0 top-0 z-40 bg-white border-b border-slate-200 text-slate-800 shadow-xs print:hidden">
       {/* 4-Hour Reminder Alert Banner with Smart Red & Gold Gradients */}
       {upcomingSchedule && !isAlertDismissed && (
         <div className="bg-gradient-to-r from-smart-maroon via-smart-red to-smart-maroon px-4 py-2 text-xs sm:text-sm font-medium flex items-center justify-between text-white shadow-inner border-b border-smart-gold/30">
@@ -105,7 +124,7 @@ export default function Navbar({ onToggleSidebar, isSidebarOpen }: NavbarProps) 
       )}
 
       {/* Main Navbar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div className="w-full px-4 sm:px-6 lg:px-4 h-16 flex items-center justify-between gap-3">
         {/* Left: Brand with LogoAkademi.png & Mobile Hamburger */}
         <div className="flex items-center gap-3">
           <button

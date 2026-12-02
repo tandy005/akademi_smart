@@ -382,41 +382,9 @@
       "recordedAt": "2026-10-20T07:23:37.027Z"
     },
     {
-      "id": "att-2026-10-20-m-9",
+      "id": "att-2026-10-20-m-18",
       "scheduleId": "2026-10-20",
-      "memberId": "m-9",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-12",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-12",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-6",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-6",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-7",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-7",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-13",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-13",
+      "memberId": "m-18",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:22:36.313Z"
@@ -425,62 +393,6 @@
       "id": "att-2026-10-20-m-3",
       "scheduleId": "2026-10-20",
       "memberId": "m-3",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-8",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-8",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-4",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-4",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-11",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-11",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-16",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-16",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-17",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-17",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-14",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-14",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:22:36.313Z"
-    },
-    {
-      "id": "att-2026-10-20-m-18",
-      "scheduleId": "2026-10-20",
-      "memberId": "m-18",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:22:36.313Z"
@@ -502,9 +414,25 @@
       "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
+      "id": "att-2026-10-20-m-8",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-8",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
       "id": "att-2026-10-20-m-1",
       "scheduleId": "2026-10-20",
       "memberId": "m-1",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-4",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-4",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:22:36.313Z"
@@ -518,9 +446,49 @@
       "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
+      "id": "att-2026-10-20-m-9",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-9",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-12",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-12",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
       "id": "att-2026-10-20-m-5",
       "scheduleId": "2026-10-20",
       "memberId": "m-5",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-6",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-6",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-11",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-11",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-16",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-16",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:22:36.313Z"
@@ -534,113 +502,41 @@
       "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
-      "id": "att-2026-10-19-m-17",
-      "scheduleId": "2026-10-19",
+      "id": "att-2026-10-20-m-7",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-7",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:22:36.313Z"
+    },
+    {
+      "id": "att-2026-10-20-m-17",
+      "scheduleId": "2026-10-20",
       "memberId": "m-17",
       "status": "HADIR",
       "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
+      "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
-      "id": "att-2026-10-19-m-9",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-9",
+      "id": "att-2026-10-20-m-14",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-14",
       "status": "HADIR",
       "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
+      "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
-      "id": "att-2026-10-19-m-1",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-1",
+      "id": "att-2026-10-20-m-13",
+      "scheduleId": "2026-10-20",
+      "memberId": "m-13",
       "status": "HADIR",
       "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-10",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-10",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-11",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-11",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-19",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-19",
-      "status": "ALPA",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
+      "recordedAt": "2026-10-20T06:22:36.313Z"
     },
     {
       "id": "att-2026-10-19-m-13",
       "scheduleId": "2026-10-19",
       "memberId": "m-13",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-14",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-14",
-      "status": "ALPA",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-15",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-15",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-16",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-16",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-8",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-8",
-      "status": "SAKIT",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-18",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-18",
-      "status": "HADIR",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-12",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-12",
-      "status": "ALPA",
-      "notes": "",
-      "recordedAt": "2026-10-20T06:19:27.800Z"
-    },
-    {
-      "id": "att-2026-10-19-m-2",
-      "scheduleId": "2026-10-19",
-      "memberId": "m-2",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:19:27.800Z"
@@ -654,6 +550,30 @@
       "recordedAt": "2026-10-20T06:19:27.800Z"
     },
     {
+      "id": "att-2026-10-19-m-9",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-9",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-8",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-8",
+      "status": "SAKIT",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-14",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-14",
+      "status": "ALPA",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
       "id": "att-2026-10-19-m-4",
       "scheduleId": "2026-10-19",
       "memberId": "m-4",
@@ -662,9 +582,9 @@
       "recordedAt": "2026-10-20T06:19:27.800Z"
     },
     {
-      "id": "att-2026-10-19-m-5",
+      "id": "att-2026-10-19-m-1",
       "scheduleId": "2026-10-19",
-      "memberId": "m-5",
+      "memberId": "m-1",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:19:27.800Z"
@@ -678,9 +598,89 @@
       "recordedAt": "2026-10-20T06:19:27.800Z"
     },
     {
+      "id": "att-2026-10-19-m-5",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-5",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-18",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-18",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-10",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-10",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-12",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-12",
+      "status": "ALPA",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
       "id": "att-2026-10-19-m-7",
       "scheduleId": "2026-10-19",
       "memberId": "m-7",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-16",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-16",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-11",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-11",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-17",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-17",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-15",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-15",
+      "status": "HADIR",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-19",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-19",
+      "status": "ALPA",
+      "notes": "",
+      "recordedAt": "2026-10-20T06:19:27.800Z"
+    },
+    {
+      "id": "att-2026-10-19-m-2",
+      "scheduleId": "2026-10-19",
+      "memberId": "m-2",
       "status": "HADIR",
       "notes": "",
       "recordedAt": "2026-10-20T06:19:27.800Z"
@@ -712,18 +712,6 @@
       "note": "Lunas di awal"
     },
     {
-      "id": "due-m-2-2027-2",
-      "memberId": "m-2",
-      "month": 2,
-      "year": 2027,
-      "amount": 10000,
-      "isPaid": true,
-      "paidAt": "2026-10-19T09:00:00.000Z",
-      "paymentMethod": "Tunai",
-      "receiptNumber": "KWT-202702-m-2-735",
-      "note": "Lunas di awal"
-    },
-    {
       "id": "due-m-18-2027-2",
       "memberId": "m-18",
       "month": 2,
@@ -733,6 +721,18 @@
       "paidAt": "2026-10-19T09:00:00.000Z",
       "paymentMethod": "Tunai",
       "receiptNumber": "KWT-202702-m-18-901",
+      "note": "Lunas di awal"
+    },
+    {
+      "id": "due-m-2-2027-2",
+      "memberId": "m-2",
+      "month": 2,
+      "year": 2027,
+      "amount": 10000,
+      "isPaid": true,
+      "paidAt": "2026-10-19T09:00:00.000Z",
+      "paymentMethod": "Tunai",
+      "receiptNumber": "KWT-202702-m-2-735",
       "note": "Lunas di awal"
     },
     {
@@ -1072,15 +1072,15 @@
       "note": "Lunas"
     },
     {
-      "id": "due-m-21-2026-11",
-      "memberId": "m-21",
+      "id": "due-m-20-2026-11",
+      "memberId": "m-20",
       "month": 11,
       "year": 2026,
       "amount": 10000,
       "isPaid": true,
       "paidAt": "2026-11-10T08:00:00.000Z",
       "paymentMethod": "Tunai",
-      "receiptNumber": "KWT-202611-m-21-202",
+      "receiptNumber": "KWT-202611-m-20-102",
       "note": "Lunas"
     },
     {
@@ -1096,16 +1096,12 @@
       "note": "Lunas"
     },
     {
-      "id": "due-m-16-2026-11",
-      "memberId": "m-16",
+      "id": "due-m-8-2026-11",
+      "memberId": "m-8",
       "month": 11,
       "year": 2026,
       "amount": 10000,
-      "isPaid": true,
-      "paidAt": "2026-10-19T09:00:00.000Z",
-      "paymentMethod": "Tunai",
-      "receiptNumber": "KWT-202611-m-16-468",
-      "note": "Lunas"
+      "isPaid": false
     },
     {
       "id": "due-m-7-2026-11",
@@ -1116,8 +1112,8 @@
       "isPaid": false
     },
     {
-      "id": "due-m-8-2026-11",
-      "memberId": "m-8",
+      "id": "due-m-17-2026-11",
+      "memberId": "m-17",
       "month": 11,
       "year": 2026,
       "amount": 10000,
@@ -1144,16 +1140,12 @@
       "isPaid": false
     },
     {
-      "id": "due-m-20-2026-11",
-      "memberId": "m-20",
+      "id": "due-m-5-2026-11",
+      "memberId": "m-5",
       "month": 11,
       "year": 2026,
       "amount": 10000,
-      "isPaid": true,
-      "paidAt": "2026-11-10T08:00:00.000Z",
-      "paymentMethod": "Tunai",
-      "receiptNumber": "KWT-202611-m-20-102",
-      "note": "Lunas"
+      "isPaid": false
     },
     {
       "id": "due-m-1-2026-11",
@@ -1176,12 +1168,16 @@
       "isPaid": false
     },
     {
-      "id": "due-m-5-2026-11",
-      "memberId": "m-5",
+      "id": "due-m-2-2026-11",
+      "memberId": "m-2",
       "month": 11,
       "year": 2026,
       "amount": 10000,
-      "isPaid": false
+      "isPaid": true,
+      "paidAt": "2026-10-19T09:00:00.000Z",
+      "paymentMethod": "Tunai",
+      "receiptNumber": "KWT-202611-m-2-638",
+      "note": "Lunas"
     },
     {
       "id": "due-m-23-2026-11",
@@ -1260,24 +1256,28 @@
       "note": "Lunas"
     },
     {
-      "id": "due-m-2-2026-11",
-      "memberId": "m-2",
+      "id": "due-m-16-2026-11",
+      "memberId": "m-16",
       "month": 11,
       "year": 2026,
       "amount": 10000,
       "isPaid": true,
       "paidAt": "2026-10-19T09:00:00.000Z",
       "paymentMethod": "Tunai",
-      "receiptNumber": "KWT-202611-m-2-638",
+      "receiptNumber": "KWT-202611-m-16-468",
       "note": "Lunas"
     },
     {
-      "id": "due-m-17-2026-11",
-      "memberId": "m-17",
+      "id": "due-m-21-2026-11",
+      "memberId": "m-21",
       "month": 11,
       "year": 2026,
       "amount": 10000,
-      "isPaid": false
+      "isPaid": true,
+      "paidAt": "2026-11-10T08:00:00.000Z",
+      "paymentMethod": "Tunai",
+      "receiptNumber": "KWT-202611-m-21-202",
+      "note": "Lunas"
     },
     {
       "id": "due-m-9-2026-11",
@@ -1506,36 +1506,14 @@
   ],
   "transactions": [
     {
-      "id": "tx-due-due-m-12-2026-11",
+      "id": "tx-due-due-m-1-2026-11",
       "type": "INCOME",
       "category": "Iuran Kas",
       "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Fajar",
+      "description": "Iuran Kas Bulan 11/2026 - Acin",
       "date": "2026-11-10",
-      "relatedDueId": "due-m-12-2026-11",
-      "receiptNumber": "KWT-202611-m-12-968",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-21-2026-11",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Arya",
-      "date": "2026-11-10",
-      "relatedDueId": "due-m-21-2026-11",
-      "receiptNumber": "KWT-202611-m-21-202",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-15-2026-11",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Taufiq",
-      "date": "2026-11-10",
-      "relatedDueId": "due-m-15-2026-11",
-      "receiptNumber": "KWT-202611-m-15-409",
+      "relatedDueId": "due-m-1-2026-11",
+      "receiptNumber": "KWT-202611-m-1-250",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -1550,14 +1528,56 @@
       "recordedBy": "Bendahara Kas"
     },
     {
-      "id": "tx-due-due-m-1-2026-11",
+      "id": "tx-1794909808819",
+      "type": "EXPENSE",
+      "category": "Operasional",
+      "amount": 215000,
+      "description": "Pembelian Kaos 2 anggota baru",
+      "date": "2026-11-10",
+      "receiptNumber": "KAS-OUT-20261110-688",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-1794909853467",
+      "type": "EXPENSE",
+      "category": "Operasional",
+      "amount": 96000,
+      "description": "Pembelian Lampu RW 50 Watt",
+      "date": "2026-11-10",
+      "receiptNumber": "KAS-OUT-20261110-132",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-15-2026-11",
       "type": "INCOME",
       "category": "Iuran Kas",
       "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Acin",
+      "description": "Iuran Kas Bulan 11/2026 - Taufiq",
       "date": "2026-11-10",
-      "relatedDueId": "due-m-1-2026-11",
-      "receiptNumber": "KWT-202611-m-1-250",
+      "relatedDueId": "due-m-15-2026-11",
+      "receiptNumber": "KWT-202611-m-15-409",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-21-2026-11",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 11/2026 - Arya",
+      "date": "2026-11-10",
+      "relatedDueId": "due-m-21-2026-11",
+      "receiptNumber": "KWT-202611-m-21-202",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-12-2026-11",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 11/2026 - Fajar",
+      "date": "2026-11-10",
+      "relatedDueId": "due-m-12-2026-11",
+      "receiptNumber": "KWT-202611-m-12-968",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -1572,36 +1592,23 @@
       "recordedBy": "Bendahara Kas"
     },
     {
-      "id": "tx-due-due-m-4-2026-12",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 12/2026 - Cllara",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-4-2026-12",
-      "receiptNumber": "KWT-202612-m-4-560",
+      "id": "tx-1794909772055",
+      "type": "EXPENSE",
+      "category": "Operasional",
+      "amount": 100000,
+      "description": "Takziah ",
+      "date": "2026-11-06",
+      "receiptNumber": "KAS-OUT-20261106-976",
       "recordedBy": "Bendahara Kas"
     },
     {
-      "id": "tx-due-due-m-16-2026-10",
+      "id": "tx-1794909677453",
       "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 10/2026 - Bu Eko",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-16-2026-10",
-      "receiptNumber": "KWT-202610-m-16-494",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-2-2027-3",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 3/2027 (Dibayar di Awal) - Syafiq",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-2-2027-3",
-      "receiptNumber": "KWT-202703-m-2-999",
+      "category": "Pendaftaran",
+      "amount": 300000,
+      "description": "Anggota Baru Arya dan Cinta",
+      "date": "2026-10-31",
+      "receiptNumber": "KAS-IN-20261031-641",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -1781,6 +1788,28 @@
       "recordedBy": "Bendahara Kas"
     },
     {
+      "id": "tx-due-due-m-1-2026-10",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 10/2026 - Acin (SMART-2026-001)",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-1-2026-10",
+      "receiptNumber": "KWT-202610-001-951",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-4-2026-10",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 10/2026 - Cllara",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-4-2026-10",
+      "receiptNumber": "KWT-202610-m-4-381",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
       "id": "tx-due-due-m-5-2026-10",
       "type": "INCOME",
       "category": "Iuran Kas",
@@ -1789,72 +1818,6 @@
       "date": "2026-10-19",
       "relatedDueId": "due-m-5-2026-10",
       "receiptNumber": "KWT-202610-m-5-909",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-4-2026-11",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Cllara",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-4-2026-11",
-      "receiptNumber": "KWT-202611-m-4-778",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-6-2026-12",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 12/2026 - Shefty",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-6-2026-12",
-      "receiptNumber": "KWT-202612-m-6-126",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-16-2026-11",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Bu Eko",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-16-2026-11",
-      "receiptNumber": "KWT-202611-m-16-468",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-16-2026-12",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 12/2026 - Bu Eko",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-16-2026-12",
-      "receiptNumber": "KWT-202612-m-16-111",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-2-2026-11",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 11/2026 - Syafiq",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-2-2026-11",
-      "receiptNumber": "KWT-202611-m-2-638",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-6-2026-10",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 10/2026 - Shefty",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-6-2026-10",
-      "receiptNumber": "KWT-202610-m-6-254",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -1869,14 +1832,14 @@
       "recordedBy": "Bendahara Kas"
     },
     {
-      "id": "tx-due-due-m-15-2026-10",
+      "id": "tx-due-due-m-2-2027-2",
       "type": "INCOME",
       "category": "Iuran Kas",
       "amount": 10000,
-      "description": "Iuran Kas Bulan 10/2026 - Taufiq",
+      "description": "Iuran Kas Bulan 2/2027 (Dibayar di Awal) - Syafiq",
       "date": "2026-10-19",
-      "relatedDueId": "due-m-15-2026-10",
-      "receiptNumber": "KWT-202610-m-15-408",
+      "relatedDueId": "due-m-2-2027-2",
+      "receiptNumber": "KWT-202702-m-2-735",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -1979,6 +1942,116 @@
       "recordedBy": "Bendahara Kas"
     },
     {
+      "id": "tx-due-due-m-15-2026-10",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 10/2026 - Taufiq",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-15-2026-10",
+      "receiptNumber": "KWT-202610-m-15-408",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-4-2026-11",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 11/2026 - Cllara",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-4-2026-11",
+      "receiptNumber": "KWT-202611-m-4-778",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-6-2026-12",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 12/2026 - Shefty",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-6-2026-12",
+      "receiptNumber": "KWT-202612-m-6-126",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-16-2026-11",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 11/2026 - Bu Eko",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-16-2026-11",
+      "receiptNumber": "KWT-202611-m-16-468",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-16-2026-12",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 12/2026 - Bu Eko",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-16-2026-12",
+      "receiptNumber": "KWT-202612-m-16-111",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-2-2026-11",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 11/2026 - Syafiq",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-2-2026-11",
+      "receiptNumber": "KWT-202611-m-2-638",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-6-2026-10",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 10/2026 - Shefty",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-6-2026-10",
+      "receiptNumber": "KWT-202610-m-6-254",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-4-2026-12",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 12/2026 - Cllara",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-4-2026-12",
+      "receiptNumber": "KWT-202612-m-4-560",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-16-2026-10",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 10/2026 - Bu Eko",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-16-2026-10",
+      "receiptNumber": "KWT-202610-m-16-494",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
+      "id": "tx-due-due-m-2-2027-3",
+      "type": "INCOME",
+      "category": "Iuran Kas",
+      "amount": 10000,
+      "description": "Iuran Kas Bulan 3/2027 (Dibayar di Awal) - Syafiq",
+      "date": "2026-10-19",
+      "relatedDueId": "due-m-2-2027-3",
+      "receiptNumber": "KWT-202703-m-2-999",
+      "recordedBy": "Bendahara Kas"
+    },
+    {
       "id": "tx-due-due-m-20-2026-10",
       "type": "INCOME",
       "category": "Iuran Kas",
@@ -1998,39 +2071,6 @@
       "date": "2026-10-19",
       "relatedDueId": "due-m-21-2026-10",
       "receiptNumber": "KWT-202610-m-21-201",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-1-2026-10",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 10/2026 - Acin (SMART-2026-001)",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-1-2026-10",
-      "receiptNumber": "KWT-202610-001-951",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-4-2026-10",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 10/2026 - Cllara",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-4-2026-10",
-      "receiptNumber": "KWT-202610-m-4-381",
-      "recordedBy": "Bendahara Kas"
-    },
-    {
-      "id": "tx-due-due-m-2-2027-2",
-      "type": "INCOME",
-      "category": "Iuran Kas",
-      "amount": 10000,
-      "description": "Iuran Kas Bulan 2/2027 (Dibayar di Awal) - Syafiq",
-      "date": "2026-10-19",
-      "relatedDueId": "due-m-2-2027-2",
-      "receiptNumber": "KWT-202702-m-2-735",
       "recordedBy": "Bendahara Kas"
     },
     {
@@ -2101,16 +2141,6 @@
       "recordedBy": "Bendahara Smart 09"
     },
     {
-      "id": "tx-202608-05",
-      "type": "EXPENSE",
-      "category": "Peralatan/Bola",
-      "amount": 220000,
-      "description": "Membeli Bola Voli AB King Pro",
-      "date": "2026-08-20",
-      "receiptNumber": "KAS-OUT-20260820-2",
-      "recordedBy": "Pengurus Smart 09"
-    },
-    {
       "id": "tx-202608-04",
       "type": "EXPENSE",
       "category": "Peralatan/Bola",
@@ -2128,6 +2158,16 @@
       "description": "Sumbangan Donatur (Penutup Kekurangan Pengadaan Kaos & Bola)",
       "date": "2026-08-20",
       "receiptNumber": "KAS-IN-20260820-DONATUR",
+      "recordedBy": "Pengurus Smart 09"
+    },
+    {
+      "id": "tx-202608-05",
+      "type": "EXPENSE",
+      "category": "Peralatan/Bola",
+      "amount": 220000,
+      "description": "Membeli Bola Voli AB King Pro",
+      "date": "2026-08-20",
+      "receiptNumber": "KAS-OUT-20260820-2",
       "recordedBy": "Pengurus Smart 09"
     },
     {

@@ -1,4 +1,9 @@
 import type { Metadata } from 'next';
+import '@fontsource-variable/roboto/wght.css';
+import '@fontsource/poppins/latin-600.css';
+import '@fontsource/poppins/latin-700.css';
+import '@fontsource/poppins/latin-800.css';
+import '@fontsource/poppins/latin-900.css';
 import './globals.css';
 import { RoleProvider } from '@/context/RoleContext';
 import AppShell from '@/components/AppShell';

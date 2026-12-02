@@ -100,13 +100,13 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
       {isOpen && (
         <div
           onClick={onClose}
-          className="fixed inset-0 z-40 bg-slate-950/75 backdrop-blur-xs lg:hidden"
+          className="fixed inset-x-0 bottom-0 top-[var(--app-header-height,4rem)] z-40 bg-slate-950/75 backdrop-blur-xs lg:hidden"
         />
       )}
 
       {/* Sidebar Content */}
       <aside
-        className={`fixed top-16 bottom-0 left-0 z-40 w-64 bg-white border-r border-slate-200 transition-transform duration-200 ease-in-out lg:translate-x-0 print:hidden ${
+        className={`fixed top-[var(--app-header-height,4rem)] bottom-0 left-0 z-40 w-64 bg-white border-r border-slate-200 transition-transform duration-200 ease-in-out lg:translate-x-0 print:hidden ${
           isOpen ? 'translate-x-0' : '-translate-x-full'
         } flex flex-col justify-between shadow-xs`}
       >

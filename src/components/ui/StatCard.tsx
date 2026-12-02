@@ -37,13 +37,13 @@ export default function StatCard({
     >
       <div>
         <div className="flex items-center justify-between text-slate-500 mb-2">
-          <span className="text-xs font-semibold">{title}</span>
+          <span className="text-sm font-medium">{title}</span>
           <div className={`p-2 rounded-xl border ${iconBgClasses}`}>{icon}</div>
         </div>
-        <div className="text-2xl font-black text-slate-900 tracking-tight">{value}</div>
+        <div className="font-display text-2xl sm:text-3xl font-bold tabular-nums text-slate-900 tracking-tight">{value}</div>
       </div>
 
-      <div className="text-xs text-slate-500 mt-2 flex items-center justify-between pt-2 border-t border-slate-100">
+      <div className="text-xs text-slate-500 mt-4 flex flex-wrap items-center gap-2 justify-between pt-3 border-t border-slate-100">
         <span>{subtitle}</span>
         {linkHref && linkText && (
           <Link

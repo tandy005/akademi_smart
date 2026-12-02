@@ -82,7 +82,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           isSidebarOpen={isSidebarOpen}
         />
       </div>
-      <div className="flex flex-1">
+      <div className="flex flex-1 pt-[var(--app-header-height,4rem)] print:pt-0">
         <div className="print:hidden">
           <Sidebar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} />
         </div>

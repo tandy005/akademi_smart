@@ -73,7 +73,7 @@ export default function DashboardPage() {
         fetch('/api/members'),
         fetch(`/api/dues?year=${currentYear}`),
         fetch('/api/finance'),
-        fetch('/api/attendance'),
+        role === 'MEMBER' ? fetch('/api/attendance') : null,
       ]);
 
       if (membersRes.ok) setMembers(await membersRes.json());
@@ -81,7 +81,7 @@ export default function DashboardPage() {
         const d = await duesRes.json();
         setDues(d.dues || []);
       }
-      if (attRes.ok) {
+      if (attRes?.ok) {
         setAttendances(await attRes.json());
       }
       if (financeRes.ok) {
@@ -139,17 +139,6 @@ export default function DashboardPage() {
     return counts;
   }, [monthlyAttendances, currentMember]);
 
-  // Statistik tim keseluruhan bulan ini untuk Admin / Pengurus
-  const teamAttendanceStats = useMemo(() => {
-    const counts = { HADIR: 0, IZIN: 0, SAKIT: 0, ALPA: 0, total: monthlyAttendances.length };
-    monthlyAttendances.forEach((r) => {
-      if (r.status in counts) {
-        counts[r.status]++;
-      }
-    });
-    return counts;
-  }, [monthlyAttendances]);
-
   // Total Anggota, Putra & Putri
   const totalMembers = members.length;
   const putraMembers = members.filter((m) => m.gender === 'Putra').length;
@@ -182,11 +171,11 @@ export default function DashboardPage() {
   return (
     <div className="space-y-7">
       {/* Welcome Banner with Akademi Smart Hero Theme */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#8F0000] via-[#5C0303] to-[#1C0202] border border-[#A81B1B]/40 p-6 sm:p-8 shadow-2xl shadow-black/25">
-        {/* Subtle decorative glow */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#8F0000] via-[#5C0303] to-[#1C0202] border border-[#A81B1B]/40 p-5 sm:p-8 lg:p-10 shadow-lg shadow-black/25">
+        <div aria-hidden="true" className="court-lines court-lines-dashboard" />
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#D00000]/15 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20"></div>
 
-        <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div className="relative z-10 flex flex-col items-start gap-5">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2">
               <AcademyLogo size="sm" showText={false} />
@@ -194,7 +183,7 @@ export default function DashboardPage() {
                 Akademi Voly Smart 09
               </Badge>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-4xl font-bold text-white tracking-tight leading-tight">
               {role === 'ADMIN'
                 ? 'Dashboard Manajemen & Pengurus'
                 : `Selamat Datang, ${currentMember ? currentMember.name : 'Anggota'}`}
@@ -310,29 +299,26 @@ export default function DashboardPage() {
       {/* ======================================================== */}
       {/* SECTION: KEHADIRAN & ABSENSI BULAN INI                    */}
       {/* ======================================================== */}
-      <div>
-        <div className="flex items-center justify-between mb-3 px-1">
-          <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center">
-              <ClipboardCheck className="w-3.5 h-3.5" />
+      {role === 'MEMBER' && (
+        <div>
+          <div className="flex items-center justify-between mb-3 px-1">
+            <div className="flex items-center gap-2">
+              <div className="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center">
+                <ClipboardCheck className="w-3.5 h-3.5" />
+              </div>
+              <h2 className="text-sm font-bold uppercase tracking-wider text-slate-800">
+                {`Kehadiran Latihan Anda (${MONTH_NAMES[currentMonth - 1]} ${currentYear})`}
+              </h2>
             </div>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-800">
-              {role === 'MEMBER'
-                ? `Kehadiran Latihan Anda (${MONTH_NAMES[currentMonth - 1]} ${currentYear})`
-                : `Rekap Kehadiran Tim (${MONTH_NAMES[currentMonth - 1]} ${currentYear})`}
-            </h2>
+            <Link
+              href="/absensi"
+              className="text-xs text-[#8F0000] hover:text-[#D00000] hover:underline font-semibold flex items-center gap-1"
+            >
+              Lihat Lembar Absensi{' '}
+              <ArrowRight className="w-3 h-3" />
+            </Link>
           </div>
-          <Link
-            href="/absensi"
-            className="text-xs text-[#8F0000] hover:text-[#D00000] hover:underline font-semibold flex items-center gap-1"
-          >
-            {role === 'MEMBER' ? 'Lihat Lembar Absensi' : 'Catat & Kelola Absensi'}{' '}
-            <ArrowRight className="w-3 h-3" />
-          </Link>
-        </div>
 
-        {role === 'MEMBER' ? (
-          /* TAMPILAN KHUSUS ANGGOTA (MEMBER): Masuk berapa kali, Izin berapa kali, Sakit berapa kali */
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {/* Hadir */}
             <div className="rounded-2xl bg-white border border-slate-200 hover:border-emerald-300 transition-all p-5 space-y-1.5 shadow-xs">
@@ -410,83 +396,8 @@ export default function DashboardPage() {
               </p>
             </div>
           </div>
-        ) : (
-          /* TAMPILAN UNTUK ADMIN / PENGURUS: Rekap Seluruh Tim */
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="rounded-2xl bg-white border border-slate-200 hover:border-emerald-300 transition-all p-5 space-y-1.5 shadow-xs">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-emerald-700 flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  Total Hadir Tim
-                </span>
-                <span className="p-1 rounded-lg bg-emerald-50 text-emerald-600 border border-emerald-200">
-                  <CheckCircle2 className="w-3 h-3" />
-                </span>
-              </div>
-              <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {teamAttendanceStats.HADIR} <span className="text-xs font-normal text-slate-500">atlet</span>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                Kehadiran atlet bulan ini
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-white border border-slate-200 hover:border-blue-300 transition-all p-5 space-y-1.5 shadow-xs">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-blue-700 flex items-center gap-1.5">
-                  <ClipboardCheck className="w-3.5 h-3.5" />
-                  Total Izin Tim
-                </span>
-                <span className="p-1 rounded-lg bg-blue-50 text-blue-600 border border-blue-200">
-                  <ClipboardCheck className="w-3 h-3" />
-                </span>
-              </div>
-              <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {teamAttendanceStats.IZIN} <span className="text-xs font-normal text-slate-500">atlet</span>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                Izin berhalangan hadir
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-white border border-slate-200 hover:border-amber-300 transition-all p-5 space-y-1.5 shadow-xs">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-amber-700 flex items-center gap-1.5">
-                  <AlertCircle className="w-3.5 h-3.5" />
-                  Total Sakit Tim
-                </span>
-                <span className="p-1 rounded-lg bg-amber-50 text-amber-600 border border-amber-200">
-                  <AlertCircle className="w-3 h-3" />
-                </span>
-              </div>
-              <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {teamAttendanceStats.SAKIT} <span className="text-xs font-normal text-slate-500">atlet</span>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                Sakit / istirahat medis
-              </p>
-            </div>
-
-            <div className="rounded-2xl bg-white border border-slate-200 hover:border-rose-300 transition-all p-5 space-y-1.5 shadow-xs">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-rose-700 flex items-center gap-1.5">
-                  <AlertCircle className="w-3.5 h-3.5" />
-                  Total Alpa Tim
-                </span>
-                <span className="p-1 rounded-lg bg-rose-50 text-rose-600 border border-rose-200">
-                  <AlertCircle className="w-3 h-3" />
-                </span>
-              </div>
-              <div className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                {teamAttendanceStats.ALPA} <span className="text-xs font-normal text-slate-500">atlet</span>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                Tanpa keterangan
-              </p>
-            </div>
-          </div>
-        )}
-      </div>
+        </div>
+      )}
 
       {/* ======================================================== */}
       {/* SECTION 1: RINGKASAN DATA ANGGOTA (POIN 1, 2, 3)         */}
